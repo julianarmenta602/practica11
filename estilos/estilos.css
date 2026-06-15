@@ -1,0 +1,168 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: verdana;
+}
+
+.contenedor{
+	width: 80%;
+	margin: 0 auto;
+
+}
+
+header menu{
+	background: rgba(20, 020, 020, 0.5);
+	padding: 10px 20px;
+	color: orange;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+header nav a{
+	color: #d3d3d3;
+	text-decoration: none;
+	display: inline-block;
+	margin: 10px;
+	padding: 10px;
+	border-bottom: 3px solid transparent;
+}
+header nav a:hover{
+	color: orange;
+	border-bottom: 3px solid orange ;
+}
+
+header{
+	width: 100%;
+	background: url("../img/imagen1.jpg");
+	height: 100vh;
+	background-size: cover;
+}
+
+main{
+	padding: 20px;
+}
+
+ main .acercademi .foto{
+ 	width: 100px;
+ 	height: 100px;
+ 	border-radius: 100%; 
+ 	margin: 15px auto;
+ 	background: orange;
+ }
+
+ main .acercademi .texto{
+ 	text-align: center;
+ }
+
+ main .acercademi h3{
+ 	text-align: center;
+ }
+
+ main .acercademi img{
+ 	width: 100px;
+ 	height: 100px;
+ 	border-radius: 100%;
+ }
+
+ .contacto .nombre,
+  .contacto .correo,
+   .contacto textarea{
+   	padding: 10px;
+   	outline: none;
+   	border: none;
+   	border-bottom: 2px solid #b5b5b5;
+
+   }
+
+ .contacto .nombre,
+ .contacto .correo{
+ 	width: 45%;
+ 	margin: 10px;
+ }
+
+ .contacto textarea{
+ 	min-width: 95%;
+ 	max-width: 95%;
+ 	min-height: 100px;
+ 	max-height: 300px;
+
+ }
+
+ .contacto .boton{
+ 	background: orange;
+ 	padding: 4px 14px;
+ 	color: black;
+ 	border: none;
+ 	outline: none;
+ 	margin: 24px;
+ }
+
+ main form{
+ 	display: flex;
+ 	flex-wrap: wrap;
+ 	justify-content: space-evenly;
+
+ }
+
+ .contacto .correo:focus,
+ .contacto .nombre:focus,
+ .contacto textarea:focus{
+ 	border-bottom: 3px solid orange;
+ 	transition: 0.8s;
+ }
+
+.contacto h3{
+	text-align: center;
+	margin: 30px;
+}
+
+/*portafolio*/
+
+.portafolio{
+	text-align: center;
+	padding: 20px;
+}
+
+.portafolio .imagen{
+	width: 250px;
+	height: 250px;
+	background: orange;
+	margin: 10px;
+}
+
+.portafolio .galeria{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}
+
+.portafolio .galeria img{
+	height: 250px;
+	width: 250px;
+	opacity: 0.5;
+}
+
+.portafolio .galeria img:hover{
+	opacity: 1;
+}
+
+
+
+footer{
+	color: white;
+	background: rgb(20,20,20);
+	padding: 25px;
+	text-align: center;
+}
+
+footer a{
+	font-size: 25px;
+	color: #b5b5b5;
+	margin: 15px;
+	display: inline-block;
+}
